@@ -1,0 +1,11 @@
+/* Estilos básicos para o QR Code Reader */
+#camera-feed {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+/* O canvas é usado para processar o vídeo, deve ser invisível */
+#camera-canvas {
+    display: none;
+}

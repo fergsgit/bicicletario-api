@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicicletário UniSales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-indigo-700">Bicicletário</h1>
+            <nav id="nav-links">
+                </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        <div id="login-view" class="max-w-md mx-auto bg-white p-8 rounded-lg shadow-lg">
+            </div>
+        <div id="cadastro-view" class="max-w-md mx-auto bg-white p-8 rounded-lg shadow-lg hidden">
+            </div>
+        <div id="app-view" class="hidden">
+            </div>
+    </main>
+    
+    <div id="notification" class="fixed bottom-4 right-4 p-4 text-white rounded-lg shadow-xl hidden transition-opacity duration-300 opacity-0" role="alert">
+        </div>
+
+    <script src="./js/script.js" type="module"></script>
+</body>
+</html>
